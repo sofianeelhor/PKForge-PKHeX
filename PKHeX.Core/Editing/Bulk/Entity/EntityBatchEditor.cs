@@ -13,7 +13,7 @@ public sealed class EntityBatchEditor() : BatchEditingBase<PKM, BatchInfo>(Entit
     private static readonly Type[] EntityTypes =
     [
         typeof (PK9), typeof (PA9),
-        typeof (PK8), typeof (PA8), typeof (PB8),
+        typeof (PK8), typeof (PA8), typeof (PB8), typeof (PB8LUMI),
         typeof (PB7),
         typeof (PK7), typeof (PK6), typeof (PK5), typeof (PK4), typeof(BK4), typeof(RK4),
         typeof (PK3), typeof (XK3), typeof (CK3),
